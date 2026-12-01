@@ -1,5 +1,6 @@
 # QA Task Credit Samadhan
 # Loan EMI Calculator (React)
+#Website: https://qa-task-credit-samadhan.vercel.app/
 
 A lightweight, reusable React component that calculates Monthly EMI and Total Interest Payable in real time with input validation.
 
