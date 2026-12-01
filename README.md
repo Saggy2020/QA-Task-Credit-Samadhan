@@ -19,7 +19,6 @@ A lightweight, reusable React component that calculates Monthly EMI and Total In
 - `n` = Tenure in Months (`Years × 12`)
 
 ## How to Run Locally
-1. Clone the repository: `git clone <your-repo-url>`
+1. Clone the repository: `git clone <https://github.com/Saggy2020/QA-Task-Credit-Samadhan>`
 2. Install dependencies: `npm install`
 3. Start the dev server: `npm run dev`
-
